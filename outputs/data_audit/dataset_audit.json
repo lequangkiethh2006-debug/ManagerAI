@@ -1,0 +1,3305 @@
+{
+  "Customer Churn.csv": {
+    "filename": "Customer Churn.csv",
+    "format": ".csv",
+    "rows": 3150,
+    "columns": 16,
+    "column_names": [
+      "Call  Failure",
+      "Complains",
+      "Subscription  Length",
+      "Charge  Amount",
+      "Seconds of Use",
+      "Frequency of use",
+      "Frequency of SMS",
+      "Distinct Called Numbers",
+      "Age Group",
+      "Tariff Plan",
+      "Status",
+      "Age",
+      "Customer Value",
+      "FN",
+      "FP",
+      "Churn"
+    ],
+    "data_types": {
+      "Call  Failure": "int64",
+      "Complains": "int64",
+      "Subscription  Length": "int64",
+      "Charge  Amount": "int64",
+      "Seconds of Use": "int64",
+      "Frequency of use": "int64",
+      "Frequency of SMS": "int64",
+      "Distinct Called Numbers": "int64",
+      "Age Group": "int64",
+      "Tariff Plan": "int64",
+      "Status": "int64",
+      "Age": "int64",
+      "Customer Value": "float64",
+      "FN": "float64",
+      "FP": "float64",
+      "Churn": "int64"
+    },
+    "missing_value_counts": {
+      "Call  Failure": 0,
+      "Complains": 0,
+      "Subscription  Length": 0,
+      "Charge  Amount": 0,
+      "Seconds of Use": 0,
+      "Frequency of use": 0,
+      "Frequency of SMS": 0,
+      "Distinct Called Numbers": 0,
+      "Age Group": 0,
+      "Tariff Plan": 0,
+      "Status": 0,
+      "Age": 0,
+      "Customer Value": 0,
+      "FN": 0,
+      "FP": 0,
+      "Churn": 0
+    },
+    "missing_percentages": {
+      "Call  Failure": 0.0,
+      "Complains": 0.0,
+      "Subscription  Length": 0.0,
+      "Charge  Amount": 0.0,
+      "Seconds of Use": 0.0,
+      "Frequency of use": 0.0,
+      "Frequency of SMS": 0.0,
+      "Distinct Called Numbers": 0.0,
+      "Age Group": 0.0,
+      "Tariff Plan": 0.0,
+      "Status": 0.0,
+      "Age": 0.0,
+      "Customer Value": 0.0,
+      "FN": 0.0,
+      "FP": 0.0,
+      "Churn": 0.0
+    },
+    "duplicate_rows": 300,
+    "unique_value_counts": {
+      "Call  Failure": 37,
+      "Complains": 2,
+      "Subscription  Length": 45,
+      "Charge  Amount": 11,
+      "Seconds of Use": 1756,
+      "Frequency of use": 242,
+      "Frequency of SMS": 405,
+      "Distinct Called Numbers": 92,
+      "Age Group": 5,
+      "Tariff Plan": 2,
+      "Status": 2,
+      "Age": 5,
+      "Customer Value": 2654,
+      "FN": 2654,
+      "FP": 2195,
+      "Churn": 2
+    },
+    "numerical_descriptive_statistics": {
+      "Call  Failure": {
+        "count": 3150.0,
+        "mean": 7.627936507936508,
+        "std": 7.263885566996692,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 6.0,
+        "75%": 12.0,
+        "max": 36.0
+      },
+      "Complains": {
+        "count": 3150.0,
+        "mean": 0.07650793650793651,
+        "std": 0.26585129165247456,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Subscription  Length": {
+        "count": 3150.0,
+        "mean": 32.54190476190476,
+        "std": 8.573482061327232,
+        "min": 3.0,
+        "25%": 30.0,
+        "50%": 35.0,
+        "75%": 38.0,
+        "max": 47.0
+      },
+      "Charge  Amount": {
+        "count": 3150.0,
+        "mean": 0.9428571428571428,
+        "std": 1.5210718803527454,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 10.0
+      },
+      "Seconds of Use": {
+        "count": 3150.0,
+        "mean": 4472.459682539683,
+        "std": 4197.908686504334,
+        "min": 0.0,
+        "25%": 1391.25,
+        "50%": 2990.0,
+        "75%": 6478.25,
+        "max": 17090.0
+      },
+      "Frequency of use": {
+        "count": 3150.0,
+        "mean": 69.46063492063492,
+        "std": 57.41330775063302,
+        "min": 0.0,
+        "25%": 27.0,
+        "50%": 54.0,
+        "75%": 95.0,
+        "max": 255.0
+      },
+      "Frequency of SMS": {
+        "count": 3150.0,
+        "mean": 73.17492063492064,
+        "std": 112.23755969319922,
+        "min": 0.0,
+        "25%": 6.0,
+        "50%": 21.0,
+        "75%": 87.0,
+        "max": 522.0
+      },
+      "Distinct Called Numbers": {
+        "count": 3150.0,
+        "mean": 23.50984126984127,
+        "std": 17.21733743799194,
+        "min": 0.0,
+        "25%": 10.0,
+        "50%": 21.0,
+        "75%": 34.0,
+        "max": 97.0
+      },
+      "Age Group": {
+        "count": 3150.0,
+        "mean": 2.826031746031746,
+        "std": 0.8925551072658305,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 3.0,
+        "max": 5.0
+      },
+      "Tariff Plan": {
+        "count": 3150.0,
+        "mean": 1.0777777777777777,
+        "std": 0.26786409466734135,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Status": {
+        "count": 3150.0,
+        "mean": 1.2482539682539682,
+        "std": 0.43206851309493155,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Age": {
+        "count": 3150.0,
+        "mean": 30.998412698412697,
+        "std": 8.831095499304965,
+        "min": 15.0,
+        "25%": 25.0,
+        "50%": 30.0,
+        "75%": 30.0,
+        "max": 55.0
+      },
+      "Customer Value": {
+        "count": 3150.0,
+        "mean": 470.9729158730159,
+        "std": 517.0154327987643,
+        "min": 0.0,
+        "25%": 113.80125,
+        "50%": 228.48,
+        "75%": 788.3887500000001,
+        "max": 2165.28
+      },
+      "FN": {
+        "count": 3150.0,
+        "mean": 423.8756242857143,
+        "std": 465.3138895188879,
+        "min": 0.0,
+        "25%": 102.421125,
+        "50%": 205.632,
+        "75%": 709.5498749999999,
+        "max": 1948.752
+      },
+      "FP": {
+        "count": 3150.0,
+        "mean": 98.30468825396827,
+        "std": 50.72449246934447,
+        "min": 60.0,
+        "25%": 61.380125,
+        "50%": 72.848,
+        "75%": 128.838875,
+        "max": 266.528
+      },
+      "Churn": {
+        "count": 3150.0,
+        "mean": 0.15714285714285714,
+        "std": 0.3639931870784559,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "categorical_distributions": {},
+    "potential_targets": [
+      "Churn"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "customer_churn_dataset-testing-master.csv": {
+    "filename": "customer_churn_dataset-testing-master.csv",
+    "format": ".csv",
+    "rows": 64374,
+    "columns": 12,
+    "column_names": [
+      "CustomerID",
+      "Age",
+      "Gender",
+      "Tenure",
+      "Usage Frequency",
+      "Support Calls",
+      "Payment Delay",
+      "Subscription Type",
+      "Contract Length",
+      "Total Spend",
+      "Last Interaction",
+      "Churn"
+    ],
+    "data_types": {
+      "CustomerID": "int64",
+      "Age": "int64",
+      "Gender": "str",
+      "Tenure": "int64",
+      "Usage Frequency": "int64",
+      "Support Calls": "int64",
+      "Payment Delay": "int64",
+      "Subscription Type": "str",
+      "Contract Length": "str",
+      "Total Spend": "int64",
+      "Last Interaction": "int64",
+      "Churn": "int64"
+    },
+    "missing_value_counts": {
+      "CustomerID": 0,
+      "Age": 0,
+      "Gender": 0,
+      "Tenure": 0,
+      "Usage Frequency": 0,
+      "Support Calls": 0,
+      "Payment Delay": 0,
+      "Subscription Type": 0,
+      "Contract Length": 0,
+      "Total Spend": 0,
+      "Last Interaction": 0,
+      "Churn": 0
+    },
+    "missing_percentages": {
+      "CustomerID": 0.0,
+      "Age": 0.0,
+      "Gender": 0.0,
+      "Tenure": 0.0,
+      "Usage Frequency": 0.0,
+      "Support Calls": 0.0,
+      "Payment Delay": 0.0,
+      "Subscription Type": 0.0,
+      "Contract Length": 0.0,
+      "Total Spend": 0.0,
+      "Last Interaction": 0.0,
+      "Churn": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "CustomerID": 64374,
+      "Age": 48,
+      "Gender": 2,
+      "Tenure": 60,
+      "Usage Frequency": 30,
+      "Support Calls": 11,
+      "Payment Delay": 31,
+      "Subscription Type": 3,
+      "Contract Length": 3,
+      "Total Spend": 901,
+      "Last Interaction": 30,
+      "Churn": 2
+    },
+    "numerical_descriptive_statistics": {
+      "CustomerID": {
+        "count": 64374.0,
+        "mean": 32187.5,
+        "std": 18583.317451413244,
+        "min": 1.0,
+        "25%": 16094.25,
+        "50%": 32187.5,
+        "75%": 48280.75,
+        "max": 64374.0
+      },
+      "Age": {
+        "count": 64374.0,
+        "mean": 41.97098207350794,
+        "std": 13.924911309026154,
+        "min": 18.0,
+        "25%": 30.0,
+        "50%": 42.0,
+        "75%": 54.0,
+        "max": 65.0
+      },
+      "Tenure": {
+        "count": 64374.0,
+        "mean": 31.994827104110357,
+        "std": 17.098234043436296,
+        "min": 1.0,
+        "25%": 18.0,
+        "50%": 33.0,
+        "75%": 47.0,
+        "max": 60.0
+      },
+      "Usage Frequency": {
+        "count": 64374.0,
+        "mean": 15.080234256066113,
+        "std": 8.816470068658722,
+        "min": 1.0,
+        "25%": 7.0,
+        "50%": 15.0,
+        "75%": 23.0,
+        "max": 30.0
+      },
+      "Support Calls": {
+        "count": 64374.0,
+        "mean": 5.400689719451953,
+        "std": 3.1140047039068754,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 6.0,
+        "75%": 8.0,
+        "max": 10.0
+      },
+      "Payment Delay": {
+        "count": 64374.0,
+        "mean": 17.13395159536459,
+        "std": 8.852211096659286,
+        "min": 0.0,
+        "25%": 10.0,
+        "50%": 19.0,
+        "75%": 25.0,
+        "max": 30.0
+      },
+      "Total Spend": {
+        "count": 64374.0,
+        "mean": 541.0233790039457,
+        "std": 260.8748090082521,
+        "min": 100.0,
+        "25%": 313.0,
+        "50%": 534.0,
+        "75%": 768.0,
+        "max": 1000.0
+      },
+      "Last Interaction": {
+        "count": 64374.0,
+        "mean": 15.498850467580079,
+        "std": 8.638436266345787,
+        "min": 1.0,
+        "25%": 8.0,
+        "50%": 15.0,
+        "75%": 23.0,
+        "max": 30.0
+      },
+      "Churn": {
+        "count": 64374.0,
+        "mean": 0.47368502811694163,
+        "std": 0.4993109202824684,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 1.0
+      }
+    },
+    "categorical_distributions": {
+      "Gender": {
+        "Female": 34353,
+        "Male": 30021
+      },
+      "Subscription Type": {
+        "Standard": 21502,
+        "Basic": 21451,
+        "Premium": 21421
+      },
+      "Contract Length": {
+        "Monthly": 22130,
+        "Annual": 21410,
+        "Quarterly": 20834
+      }
+    },
+    "potential_targets": [
+      "Churn"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "customer_personality_clean.csv": {
+    "filename": "customer_personality_clean.csv",
+    "format": ".csv",
+    "rows": 2240,
+    "columns": 28,
+    "column_names": [
+      "ID",
+      "Education",
+      "Marital_Status",
+      "Income",
+      "Kidhome",
+      "Teenhome",
+      "Recency",
+      "MntWines",
+      "MntFruits",
+      "MntMeatProducts",
+      "MntFishProducts",
+      "MntSweetProducts",
+      "MntGoldProds",
+      "NumDealsPurchases",
+      "NumWebPurchases",
+      "NumCatalogPurchases",
+      "NumStorePurchases",
+      "NumWebVisitsMonth",
+      "AcceptedCmp3",
+      "AcceptedCmp4",
+      "AcceptedCmp5",
+      "AcceptedCmp1",
+      "AcceptedCmp2",
+      "Complain",
+      "Response",
+      "Age",
+      "Tenure_months",
+      "Income_imputed"
+    ],
+    "data_types": {
+      "ID": "int64",
+      "Education": "str",
+      "Marital_Status": "str",
+      "Income": "float64",
+      "Kidhome": "int64",
+      "Teenhome": "int64",
+      "Recency": "int64",
+      "MntWines": "int64",
+      "MntFruits": "int64",
+      "MntMeatProducts": "int64",
+      "MntFishProducts": "int64",
+      "MntSweetProducts": "int64",
+      "MntGoldProds": "int64",
+      "NumDealsPurchases": "int64",
+      "NumWebPurchases": "int64",
+      "NumCatalogPurchases": "int64",
+      "NumStorePurchases": "int64",
+      "NumWebVisitsMonth": "int64",
+      "AcceptedCmp3": "int64",
+      "AcceptedCmp4": "int64",
+      "AcceptedCmp5": "int64",
+      "AcceptedCmp1": "int64",
+      "AcceptedCmp2": "int64",
+      "Complain": "int64",
+      "Response": "int64",
+      "Age": "int64",
+      "Tenure_months": "int64",
+      "Income_imputed": "int64"
+    },
+    "missing_value_counts": {
+      "ID": 0,
+      "Education": 0,
+      "Marital_Status": 0,
+      "Income": 0,
+      "Kidhome": 0,
+      "Teenhome": 0,
+      "Recency": 0,
+      "MntWines": 0,
+      "MntFruits": 0,
+      "MntMeatProducts": 0,
+      "MntFishProducts": 0,
+      "MntSweetProducts": 0,
+      "MntGoldProds": 0,
+      "NumDealsPurchases": 0,
+      "NumWebPurchases": 0,
+      "NumCatalogPurchases": 0,
+      "NumStorePurchases": 0,
+      "NumWebVisitsMonth": 0,
+      "AcceptedCmp3": 0,
+      "AcceptedCmp4": 0,
+      "AcceptedCmp5": 0,
+      "AcceptedCmp1": 0,
+      "AcceptedCmp2": 0,
+      "Complain": 0,
+      "Response": 0,
+      "Age": 0,
+      "Tenure_months": 0,
+      "Income_imputed": 0
+    },
+    "missing_percentages": {
+      "ID": 0.0,
+      "Education": 0.0,
+      "Marital_Status": 0.0,
+      "Income": 0.0,
+      "Kidhome": 0.0,
+      "Teenhome": 0.0,
+      "Recency": 0.0,
+      "MntWines": 0.0,
+      "MntFruits": 0.0,
+      "MntMeatProducts": 0.0,
+      "MntFishProducts": 0.0,
+      "MntSweetProducts": 0.0,
+      "MntGoldProds": 0.0,
+      "NumDealsPurchases": 0.0,
+      "NumWebPurchases": 0.0,
+      "NumCatalogPurchases": 0.0,
+      "NumStorePurchases": 0.0,
+      "NumWebVisitsMonth": 0.0,
+      "AcceptedCmp3": 0.0,
+      "AcceptedCmp4": 0.0,
+      "AcceptedCmp5": 0.0,
+      "AcceptedCmp1": 0.0,
+      "AcceptedCmp2": 0.0,
+      "Complain": 0.0,
+      "Response": 0.0,
+      "Age": 0.0,
+      "Tenure_months": 0.0,
+      "Income_imputed": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "ID": 2240,
+      "Education": 4,
+      "Marital_Status": 5,
+      "Income": 1997,
+      "Kidhome": 3,
+      "Teenhome": 3,
+      "Recency": 100,
+      "MntWines": 776,
+      "MntFruits": 158,
+      "MntMeatProducts": 558,
+      "MntFishProducts": 182,
+      "MntSweetProducts": 177,
+      "MntGoldProds": 213,
+      "NumDealsPurchases": 15,
+      "NumWebPurchases": 15,
+      "NumCatalogPurchases": 14,
+      "NumStorePurchases": 14,
+      "NumWebVisitsMonth": 16,
+      "AcceptedCmp3": 2,
+      "AcceptedCmp4": 2,
+      "AcceptedCmp5": 2,
+      "AcceptedCmp1": 2,
+      "AcceptedCmp2": 2,
+      "Complain": 2,
+      "Response": 2,
+      "Age": 56,
+      "Tenure_months": 24,
+      "Income_imputed": 2
+    },
+    "numerical_descriptive_statistics": {
+      "ID": {
+        "count": 2240.0,
+        "mean": 5592.159821428571,
+        "std": 3246.6621975643407,
+        "min": 0.0,
+        "25%": 2828.25,
+        "50%": 5458.5,
+        "75%": 8427.75,
+        "max": 11191.0
+      },
+      "Income": {
+        "count": 2240.0,
+        "mean": 51980.106450392654,
+        "std": 21410.02415639101,
+        "min": 1730.0,
+        "25%": 35538.75,
+        "50%": 51411.5,
+        "75%": 68275.75,
+        "max": 162397.0
+      },
+      "Kidhome": {
+        "count": 2240.0,
+        "mean": 0.44419642857142855,
+        "std": 0.5383980977345936,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Teenhome": {
+        "count": 2240.0,
+        "mean": 0.50625,
+        "std": 0.5445382307698758,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Recency": {
+        "count": 2240.0,
+        "mean": 49.109375,
+        "std": 28.962452808378206,
+        "min": 0.0,
+        "25%": 24.0,
+        "50%": 49.0,
+        "75%": 74.0,
+        "max": 99.0
+      },
+      "MntWines": {
+        "count": 2240.0,
+        "mean": 303.9357142857143,
+        "std": 336.5973926053718,
+        "min": 0.0,
+        "25%": 23.75,
+        "50%": 173.5,
+        "75%": 504.25,
+        "max": 1493.0
+      },
+      "MntFruits": {
+        "count": 2240.0,
+        "mean": 26.302232142857143,
+        "std": 39.77343376457855,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 8.0,
+        "75%": 33.0,
+        "max": 199.0
+      },
+      "MntMeatProducts": {
+        "count": 2240.0,
+        "mean": 166.95,
+        "std": 225.7153725117536,
+        "min": 0.0,
+        "25%": 16.0,
+        "50%": 67.0,
+        "75%": 232.0,
+        "max": 1725.0
+      },
+      "MntFishProducts": {
+        "count": 2240.0,
+        "mean": 37.52544642857143,
+        "std": 54.62897940287807,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 12.0,
+        "75%": 50.0,
+        "max": 259.0
+      },
+      "MntSweetProducts": {
+        "count": 2240.0,
+        "mean": 27.06294642857143,
+        "std": 41.280498487854935,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 8.0,
+        "75%": 33.0,
+        "max": 263.0
+      },
+      "MntGoldProds": {
+        "count": 2240.0,
+        "mean": 44.021875,
+        "std": 52.16743891499733,
+        "min": 0.0,
+        "25%": 9.0,
+        "50%": 24.0,
+        "75%": 56.0,
+        "max": 362.0
+      },
+      "NumDealsPurchases": {
+        "count": 2240.0,
+        "mean": 2.325,
+        "std": 1.932237500855979,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 15.0
+      },
+      "NumWebPurchases": {
+        "count": 2240.0,
+        "mean": 4.084821428571429,
+        "std": 2.778714147388102,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 4.0,
+        "75%": 6.0,
+        "max": 27.0
+      },
+      "NumCatalogPurchases": {
+        "count": 2240.0,
+        "mean": 2.6620535714285714,
+        "std": 2.9231006555397463,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 2.0,
+        "75%": 4.0,
+        "max": 28.0
+      },
+      "NumStorePurchases": {
+        "count": 2240.0,
+        "mean": 5.790178571428571,
+        "std": 3.2509581456744323,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 5.0,
+        "75%": 8.0,
+        "max": 13.0
+      },
+      "NumWebVisitsMonth": {
+        "count": 2240.0,
+        "mean": 5.316517857142857,
+        "std": 2.426645009547286,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 6.0,
+        "75%": 7.0,
+        "max": 20.0
+      },
+      "AcceptedCmp3": {
+        "count": 2240.0,
+        "mean": 0.07276785714285715,
+        "std": 0.25981306992189507,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp4": {
+        "count": 2240.0,
+        "mean": 0.07455357142857143,
+        "std": 0.2627282848535613,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp5": {
+        "count": 2240.0,
+        "mean": 0.07276785714285715,
+        "std": 0.25981306992189507,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp1": {
+        "count": 2240.0,
+        "mean": 0.06428571428571428,
+        "std": 0.24531597433401414,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp2": {
+        "count": 2240.0,
+        "mean": 0.013392857142857142,
+        "std": 0.1149756062554841,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Complain": {
+        "count": 2240.0,
+        "mean": 0.009375,
+        "std": 0.09639116794449755,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Response": {
+        "count": 2240.0,
+        "mean": 0.14910714285714285,
+        "std": 0.35627358640847917,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Age": {
+        "count": 2240.0,
+        "mean": 45.088839285714286,
+        "std": 11.696957399609598,
+        "min": 18.0,
+        "25%": 37.0,
+        "50%": 44.0,
+        "75%": 55.0,
+        "max": 74.0
+      },
+      "Tenure_months": {
+        "count": 2240.0,
+        "mean": 11.61875,
+        "std": 6.660007514209394,
+        "min": 0.0,
+        "25%": 6.0,
+        "50%": 12.0,
+        "75%": 17.0,
+        "max": 23.0
+      },
+      "Income_imputed": {
+        "count": 2240.0,
+        "mean": 0.011160714285714286,
+        "std": 0.1050765520785702,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "categorical_distributions": {
+      "Education": {
+        "Graduation": 1127,
+        "Master": 573,
+        "PhD": 486,
+        "Basic": 54
+      },
+      "Marital_Status": {
+        "Married": 868,
+        "Together": 580,
+        "Single": 483,
+        "Divorced": 232,
+        "Widow": 77
+      }
+    },
+    "potential_targets": [
+      "Response"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "grocery_chain_data.csv": {
+    "filename": "grocery_chain_data.csv",
+    "format": ".csv",
+    "rows": 1980,
+    "columns": 11,
+    "column_names": [
+      "customer_id",
+      "store_name",
+      "transaction_date",
+      "aisle",
+      "product_name",
+      "quantity",
+      "unit_price",
+      "total_amount",
+      "discount_amount",
+      "final_amount",
+      "loyalty_points"
+    ],
+    "data_types": {
+      "customer_id": "int64",
+      "store_name": "str",
+      "transaction_date": "str",
+      "aisle": "str",
+      "product_name": "str",
+      "quantity": "float64",
+      "unit_price": "float64",
+      "total_amount": "float64",
+      "discount_amount": "float64",
+      "final_amount": "float64",
+      "loyalty_points": "int64"
+    },
+    "missing_value_counts": {
+      "customer_id": 0,
+      "store_name": 25,
+      "transaction_date": 0,
+      "aisle": 0,
+      "product_name": 0,
+      "quantity": 0,
+      "unit_price": 0,
+      "total_amount": 0,
+      "discount_amount": 0,
+      "final_amount": 0,
+      "loyalty_points": 0
+    },
+    "missing_percentages": {
+      "customer_id": 0.0,
+      "store_name": 1.2626,
+      "transaction_date": 0.0,
+      "aisle": 0.0,
+      "product_name": 0.0,
+      "quantity": 0.0,
+      "unit_price": 0.0,
+      "total_amount": 0.0,
+      "discount_amount": 0.0,
+      "final_amount": 0.0,
+      "loyalty_points": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "customer_id": 1798,
+      "store_name": 9,
+      "transaction_date": 689,
+      "aisle": 11,
+      "product_name": 18,
+      "quantity": 5,
+      "unit_price": 1439,
+      "total_amount": 1700,
+      "discount_amount": 864,
+      "final_amount": 1767,
+      "loyalty_points": 489
+    },
+    "numerical_descriptive_statistics": {
+      "customer_id": {
+        "count": 1980.0,
+        "mean": 5542.958080808081,
+        "std": 2575.77185589551,
+        "min": 1006.0,
+        "25%": 3271.5,
+        "50%": 5582.5,
+        "75%": 7791.75,
+        "max": 9998.0
+      },
+      "quantity": {
+        "count": 1980.0,
+        "mean": 2.9681818181818183,
+        "std": 1.419028173548586,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 5.0
+      },
+      "unit_price": {
+        "count": 1980.0,
+        "mean": 15.488045454545453,
+        "std": 8.400822914283134,
+        "min": 0.99,
+        "25%": 8.24,
+        "50%": 15.19,
+        "75%": 22.8625,
+        "max": 29.98
+      },
+      "total_amount": {
+        "count": 1980.0,
+        "mean": 45.90257575757576,
+        "std": 35.01859933052827,
+        "min": 1.01,
+        "25%": 18.0,
+        "50%": 37.129999999999995,
+        "75%": 67.93,
+        "max": 149.9
+      },
+      "discount_amount": {
+        "count": 1980.0,
+        "mean": 4.469590909090909,
+        "std": 4.9620005138922325,
+        "min": 0.0,
+        "25%": 1.24,
+        "50%": 3.045,
+        "75%": 5.4025,
+        "max": 29.94
+      },
+      "final_amount": {
+        "count": 1980.0,
+        "mean": 41.43298484848485,
+        "std": 32.593327997370665,
+        "min": -3.43,
+        "25%": 15.8,
+        "50%": 32.82,
+        "75%": 60.8,
+        "max": 147.91
+      },
+      "loyalty_points": {
+        "count": 1980.0,
+        "mean": 255.1479797979798,
+        "std": 146.00933339365406,
+        "min": 0.0,
+        "25%": 128.0,
+        "50%": 265.5,
+        "75%": 378.0,
+        "max": 500.0
+      }
+    },
+    "categorical_distributions": {
+      "store_name": {
+        "City Fresh Store": 235,
+        "SuperSave Central": 232,
+        "ValuePlus Market": 221,
+        "GreenGrocer Plaza": 220,
+        "Corner Grocery": 218,
+        "FamilyFood Express": 215,
+        "MegaMart Westside": 214,
+        "QuickStop Market": 208,
+        "FreshMart Downtown": 192,
+        "nan": 25
+      },
+      "transaction_date": {
+        "2023-10-18": 11,
+        "2023-09-11": 9,
+        "2024-11-12": 9,
+        "2025-03-29": 8,
+        "2024-02-15": 8,
+        "2023-11-23": 7,
+        "2024-05-28": 7,
+        "2024-06-09": 7,
+        "2025-03-19": 7,
+        "2023-09-23": 7
+      },
+      "aisle": {
+        "Beverages": 195,
+        "Personal Care": 192,
+        "Snacks & Candy": 190,
+        "Canned Goods": 190,
+        "Frozen Foods": 188,
+        "Health & Wellness": 183,
+        "Bakery": 182,
+        "Household Items": 175,
+        "Dairy": 164,
+        "Meat & Seafood": 161
+      },
+      "product_name": {
+        "Chicken Breast": 131,
+        "Onions": 127,
+        "Tomatoes": 126,
+        "Bread": 121,
+        "Potatoes": 118,
+        "Eggs": 114,
+        "Cereal": 113,
+        "Salmon": 113,
+        "Orange Juice": 112,
+        "Yogurt": 109
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "clustering"
+    ],
+    "quality_issues": [
+      "missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "item_categories_en.csv": {
+    "filename": "item_categories_en.csv",
+    "format": ".csv",
+    "rows": 84,
+    "columns": 2,
+    "column_names": [
+      "item_category_name",
+      "item_category_id"
+    ],
+    "data_types": {
+      "item_category_name": "str",
+      "item_category_id": "int64"
+    },
+    "missing_value_counts": {
+      "item_category_name": 0,
+      "item_category_id": 0
+    },
+    "missing_percentages": {
+      "item_category_name": 0.0,
+      "item_category_id": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "item_category_name": 84,
+      "item_category_id": 84
+    },
+    "numerical_descriptive_statistics": {
+      "item_category_id": {
+        "count": 84.0,
+        "mean": 41.5,
+        "std": 24.392621835300936,
+        "min": 0.0,
+        "25%": 20.75,
+        "50%": 41.5,
+        "75%": 62.25,
+        "max": 83.0
+      }
+    },
+    "categorical_distributions": {
+      "item_category_name": {
+        "PC - Headsets / Headphones": 1,
+        "Accessories - PS2": 1,
+        "Accessories - PS3": 1,
+        "Accessories - PS4": 1,
+        "Accessories - PSP": 1,
+        "Accessories - PSVita": 1,
+        "Accessories - XBOX 360": 1,
+        "Accessories - XBOX ONE": 1,
+        "Tickets (digits)": 1,
+        "Delivery of goods": 1
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "not applicable"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "M5 sampled test.csv": {
+    "filename": "M5 sampled test.csv",
+    "format": ".csv",
+    "rows": 3640,
+    "columns": 8,
+    "column_names": [
+      "id",
+      "item_id",
+      "dept_id",
+      "cat_id",
+      "store_id",
+      "state_id",
+      "demand",
+      "date"
+    ],
+    "data_types": {
+      "id": "str",
+      "item_id": "str",
+      "dept_id": "str",
+      "cat_id": "str",
+      "store_id": "str",
+      "state_id": "str",
+      "demand": "int64",
+      "date": "str"
+    },
+    "missing_value_counts": {
+      "id": 0,
+      "item_id": 0,
+      "dept_id": 0,
+      "cat_id": 0,
+      "store_id": 0,
+      "state_id": 0,
+      "demand": 0,
+      "date": 0
+    },
+    "missing_percentages": {
+      "id": 0.0,
+      "item_id": 0.0,
+      "dept_id": 0.0,
+      "cat_id": 0.0,
+      "store_id": 0.0,
+      "state_id": 0.0,
+      "demand": 0.0,
+      "date": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "id": 130,
+      "item_id": 13,
+      "dept_id": 7,
+      "cat_id": 3,
+      "store_id": 10,
+      "state_id": 3,
+      "demand": 23,
+      "date": 28
+    },
+    "numerical_descriptive_statistics": {
+      "demand": {
+        "count": 3640.0,
+        "mean": 1.1326923076923077,
+        "std": 1.9792069448736427,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 2.0,
+        "max": 40.0
+      }
+    },
+    "categorical_distributions": {
+      "id": {
+        "HOBBIES_1_022_CA_1_evaluation": 28,
+        "HOBBIES_1_209_CA_1_evaluation": 28,
+        "HOBBIES_2_041_CA_1_evaluation": 28,
+        "HOBBIES_2_113_CA_1_evaluation": 28,
+        "HOUSEHOLD_1_100_CA_1_evaluation": 28,
+        "HOUSEHOLD_1_290_CA_1_evaluation": 28,
+        "HOUSEHOLD_1_370_CA_1_evaluation": 28,
+        "HOUSEHOLD_1_489_CA_1_evaluation": 28,
+        "HOUSEHOLD_2_442_CA_1_evaluation": 28,
+        "FOODS_1_021_CA_1_evaluation": 28
+      },
+      "item_id": {
+        "HOBBIES_1_022": 280,
+        "HOBBIES_1_209": 280,
+        "HOBBIES_2_041": 280,
+        "HOBBIES_2_113": 280,
+        "HOUSEHOLD_1_100": 280,
+        "HOUSEHOLD_1_290": 280,
+        "HOUSEHOLD_1_370": 280,
+        "HOUSEHOLD_1_489": 280,
+        "HOUSEHOLD_2_442": 280,
+        "FOODS_1_021": 280
+      },
+      "dept_id": {
+        "HOUSEHOLD_1": 1120,
+        "HOBBIES_1": 560,
+        "HOBBIES_2": 560,
+        "FOODS_3": 560,
+        "HOUSEHOLD_2": 280,
+        "FOODS_1": 280,
+        "FOODS_2": 280
+      },
+      "cat_id": {
+        "HOUSEHOLD": 1400,
+        "HOBBIES": 1120,
+        "FOODS": 1120
+      },
+      "store_id": {
+        "CA_1": 364,
+        "CA_2": 364,
+        "CA_3": 364,
+        "CA_4": 364,
+        "TX_1": 364,
+        "TX_2": 364,
+        "TX_3": 364,
+        "WI_1": 364,
+        "WI_2": 364,
+        "WI_3": 364
+      },
+      "state_id": {
+        "CA": 1456,
+        "TX": 1092,
+        "WI": 1092
+      },
+      "date": {
+        "2016-03-29": 130,
+        "2016-03-30": 130,
+        "2016-03-31": 130,
+        "2016-04-01": 130,
+        "2016-04-02": 130,
+        "2016-04-03": 130,
+        "2016-04-04": 130,
+        "2016-04-05": 130,
+        "2016-04-06": 130,
+        "2016-04-07": 130
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "not applicable"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "Mall_Customers.csv": {
+    "filename": "Mall_Customers.csv",
+    "format": ".csv",
+    "rows": 200,
+    "columns": 5,
+    "column_names": [
+      "CustomerID",
+      "Gender",
+      "Age",
+      "Annual Income (k$)",
+      "Spending Score (1-100)"
+    ],
+    "data_types": {
+      "CustomerID": "int64",
+      "Gender": "str",
+      "Age": "int64",
+      "Annual Income (k$)": "int64",
+      "Spending Score (1-100)": "int64"
+    },
+    "missing_value_counts": {
+      "CustomerID": 0,
+      "Gender": 0,
+      "Age": 0,
+      "Annual Income (k$)": 0,
+      "Spending Score (1-100)": 0
+    },
+    "missing_percentages": {
+      "CustomerID": 0.0,
+      "Gender": 0.0,
+      "Age": 0.0,
+      "Annual Income (k$)": 0.0,
+      "Spending Score (1-100)": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "CustomerID": 200,
+      "Gender": 2,
+      "Age": 51,
+      "Annual Income (k$)": 64,
+      "Spending Score (1-100)": 84
+    },
+    "numerical_descriptive_statistics": {
+      "CustomerID": {
+        "count": 200.0,
+        "mean": 100.5,
+        "std": 57.879184513951124,
+        "min": 1.0,
+        "25%": 50.75,
+        "50%": 100.5,
+        "75%": 150.25,
+        "max": 200.0
+      },
+      "Age": {
+        "count": 200.0,
+        "mean": 38.85,
+        "std": 13.96900733155888,
+        "min": 18.0,
+        "25%": 28.75,
+        "50%": 36.0,
+        "75%": 49.0,
+        "max": 70.0
+      },
+      "Annual Income (k$)": {
+        "count": 200.0,
+        "mean": 60.56,
+        "std": 26.264721165271244,
+        "min": 15.0,
+        "25%": 41.5,
+        "50%": 61.5,
+        "75%": 78.0,
+        "max": 137.0
+      },
+      "Spending Score (1-100)": {
+        "count": 200.0,
+        "mean": 50.2,
+        "std": 25.823521668370173,
+        "min": 1.0,
+        "25%": 34.75,
+        "50%": 50.0,
+        "75%": 73.0,
+        "max": 99.0
+      }
+    },
+    "categorical_distributions": {
+      "Gender": {
+        "Female": 112,
+        "Male": 88
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "marketing_campaign.csv": {
+    "filename": "marketing_campaign.csv",
+    "format": ".csv",
+    "rows": 2240,
+    "columns": 29,
+    "column_names": [
+      "ID",
+      "Year_Birth",
+      "Education",
+      "Marital_Status",
+      "Income",
+      "Kidhome",
+      "Teenhome",
+      "Dt_Customer",
+      "Recency",
+      "MntWines",
+      "MntFruits",
+      "MntMeatProducts",
+      "MntFishProducts",
+      "MntSweetProducts",
+      "MntGoldProds",
+      "NumDealsPurchases",
+      "NumWebPurchases",
+      "NumCatalogPurchases",
+      "NumStorePurchases",
+      "NumWebVisitsMonth",
+      "AcceptedCmp3",
+      "AcceptedCmp4",
+      "AcceptedCmp5",
+      "AcceptedCmp1",
+      "AcceptedCmp2",
+      "Complain",
+      "Z_CostContact",
+      "Z_Revenue",
+      "Response"
+    ],
+    "data_types": {
+      "ID": "int64",
+      "Year_Birth": "int64",
+      "Education": "str",
+      "Marital_Status": "str",
+      "Income": "float64",
+      "Kidhome": "int64",
+      "Teenhome": "int64",
+      "Dt_Customer": "str",
+      "Recency": "int64",
+      "MntWines": "int64",
+      "MntFruits": "int64",
+      "MntMeatProducts": "int64",
+      "MntFishProducts": "int64",
+      "MntSweetProducts": "int64",
+      "MntGoldProds": "int64",
+      "NumDealsPurchases": "int64",
+      "NumWebPurchases": "int64",
+      "NumCatalogPurchases": "int64",
+      "NumStorePurchases": "int64",
+      "NumWebVisitsMonth": "int64",
+      "AcceptedCmp3": "int64",
+      "AcceptedCmp4": "int64",
+      "AcceptedCmp5": "int64",
+      "AcceptedCmp1": "int64",
+      "AcceptedCmp2": "int64",
+      "Complain": "int64",
+      "Z_CostContact": "int64",
+      "Z_Revenue": "int64",
+      "Response": "int64"
+    },
+    "missing_value_counts": {
+      "ID": 0,
+      "Year_Birth": 0,
+      "Education": 0,
+      "Marital_Status": 0,
+      "Income": 24,
+      "Kidhome": 0,
+      "Teenhome": 0,
+      "Dt_Customer": 0,
+      "Recency": 0,
+      "MntWines": 0,
+      "MntFruits": 0,
+      "MntMeatProducts": 0,
+      "MntFishProducts": 0,
+      "MntSweetProducts": 0,
+      "MntGoldProds": 0,
+      "NumDealsPurchases": 0,
+      "NumWebPurchases": 0,
+      "NumCatalogPurchases": 0,
+      "NumStorePurchases": 0,
+      "NumWebVisitsMonth": 0,
+      "AcceptedCmp3": 0,
+      "AcceptedCmp4": 0,
+      "AcceptedCmp5": 0,
+      "AcceptedCmp1": 0,
+      "AcceptedCmp2": 0,
+      "Complain": 0,
+      "Z_CostContact": 0,
+      "Z_Revenue": 0,
+      "Response": 0
+    },
+    "missing_percentages": {
+      "ID": 0.0,
+      "Year_Birth": 0.0,
+      "Education": 0.0,
+      "Marital_Status": 0.0,
+      "Income": 1.0714,
+      "Kidhome": 0.0,
+      "Teenhome": 0.0,
+      "Dt_Customer": 0.0,
+      "Recency": 0.0,
+      "MntWines": 0.0,
+      "MntFruits": 0.0,
+      "MntMeatProducts": 0.0,
+      "MntFishProducts": 0.0,
+      "MntSweetProducts": 0.0,
+      "MntGoldProds": 0.0,
+      "NumDealsPurchases": 0.0,
+      "NumWebPurchases": 0.0,
+      "NumCatalogPurchases": 0.0,
+      "NumStorePurchases": 0.0,
+      "NumWebVisitsMonth": 0.0,
+      "AcceptedCmp3": 0.0,
+      "AcceptedCmp4": 0.0,
+      "AcceptedCmp5": 0.0,
+      "AcceptedCmp1": 0.0,
+      "AcceptedCmp2": 0.0,
+      "Complain": 0.0,
+      "Z_CostContact": 0.0,
+      "Z_Revenue": 0.0,
+      "Response": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "ID": 2240,
+      "Year_Birth": 59,
+      "Education": 5,
+      "Marital_Status": 8,
+      "Income": 1974,
+      "Kidhome": 3,
+      "Teenhome": 3,
+      "Dt_Customer": 663,
+      "Recency": 100,
+      "MntWines": 776,
+      "MntFruits": 158,
+      "MntMeatProducts": 558,
+      "MntFishProducts": 182,
+      "MntSweetProducts": 177,
+      "MntGoldProds": 213,
+      "NumDealsPurchases": 15,
+      "NumWebPurchases": 15,
+      "NumCatalogPurchases": 14,
+      "NumStorePurchases": 14,
+      "NumWebVisitsMonth": 16,
+      "AcceptedCmp3": 2,
+      "AcceptedCmp4": 2,
+      "AcceptedCmp5": 2,
+      "AcceptedCmp1": 2,
+      "AcceptedCmp2": 2,
+      "Complain": 2,
+      "Z_CostContact": 1,
+      "Z_Revenue": 1,
+      "Response": 2
+    },
+    "numerical_descriptive_statistics": {
+      "ID": {
+        "count": 2240.0,
+        "mean": 5592.159821428571,
+        "std": 3246.6621975643407,
+        "min": 0.0,
+        "25%": 2828.25,
+        "50%": 5458.5,
+        "75%": 8427.75,
+        "max": 11191.0
+      },
+      "Year_Birth": {
+        "count": 2240.0,
+        "mean": 1968.8058035714287,
+        "std": 11.984069456885829,
+        "min": 1893.0,
+        "25%": 1959.0,
+        "50%": 1970.0,
+        "75%": 1977.0,
+        "max": 1996.0
+      },
+      "Income": {
+        "count": 2216.0,
+        "mean": 52247.25135379061,
+        "std": 25173.076660901403,
+        "min": 1730.0,
+        "25%": 35303.0,
+        "50%": 51381.5,
+        "75%": 68522.0,
+        "max": 666666.0
+      },
+      "Kidhome": {
+        "count": 2240.0,
+        "mean": 0.44419642857142855,
+        "std": 0.5383980977345936,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Teenhome": {
+        "count": 2240.0,
+        "mean": 0.50625,
+        "std": 0.5445382307698758,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 2.0
+      },
+      "Recency": {
+        "count": 2240.0,
+        "mean": 49.109375,
+        "std": 28.962452808378206,
+        "min": 0.0,
+        "25%": 24.0,
+        "50%": 49.0,
+        "75%": 74.0,
+        "max": 99.0
+      },
+      "MntWines": {
+        "count": 2240.0,
+        "mean": 303.9357142857143,
+        "std": 336.5973926053718,
+        "min": 0.0,
+        "25%": 23.75,
+        "50%": 173.5,
+        "75%": 504.25,
+        "max": 1493.0
+      },
+      "MntFruits": {
+        "count": 2240.0,
+        "mean": 26.302232142857143,
+        "std": 39.77343376457855,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 8.0,
+        "75%": 33.0,
+        "max": 199.0
+      },
+      "MntMeatProducts": {
+        "count": 2240.0,
+        "mean": 166.95,
+        "std": 225.7153725117536,
+        "min": 0.0,
+        "25%": 16.0,
+        "50%": 67.0,
+        "75%": 232.0,
+        "max": 1725.0
+      },
+      "MntFishProducts": {
+        "count": 2240.0,
+        "mean": 37.52544642857143,
+        "std": 54.62897940287807,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 12.0,
+        "75%": 50.0,
+        "max": 259.0
+      },
+      "MntSweetProducts": {
+        "count": 2240.0,
+        "mean": 27.06294642857143,
+        "std": 41.280498487854935,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 8.0,
+        "75%": 33.0,
+        "max": 263.0
+      },
+      "MntGoldProds": {
+        "count": 2240.0,
+        "mean": 44.021875,
+        "std": 52.16743891499733,
+        "min": 0.0,
+        "25%": 9.0,
+        "50%": 24.0,
+        "75%": 56.0,
+        "max": 362.0
+      },
+      "NumDealsPurchases": {
+        "count": 2240.0,
+        "mean": 2.325,
+        "std": 1.932237500855979,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 15.0
+      },
+      "NumWebPurchases": {
+        "count": 2240.0,
+        "mean": 4.084821428571429,
+        "std": 2.778714147388102,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 4.0,
+        "75%": 6.0,
+        "max": 27.0
+      },
+      "NumCatalogPurchases": {
+        "count": 2240.0,
+        "mean": 2.6620535714285714,
+        "std": 2.9231006555397463,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 2.0,
+        "75%": 4.0,
+        "max": 28.0
+      },
+      "NumStorePurchases": {
+        "count": 2240.0,
+        "mean": 5.790178571428571,
+        "std": 3.2509581456744323,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 5.0,
+        "75%": 8.0,
+        "max": 13.0
+      },
+      "NumWebVisitsMonth": {
+        "count": 2240.0,
+        "mean": 5.316517857142857,
+        "std": 2.426645009547286,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 6.0,
+        "75%": 7.0,
+        "max": 20.0
+      },
+      "AcceptedCmp3": {
+        "count": 2240.0,
+        "mean": 0.07276785714285715,
+        "std": 0.25981306992189507,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp4": {
+        "count": 2240.0,
+        "mean": 0.07455357142857143,
+        "std": 0.2627282848535613,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp5": {
+        "count": 2240.0,
+        "mean": 0.07276785714285715,
+        "std": 0.25981306992189507,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp1": {
+        "count": 2240.0,
+        "mean": 0.06428571428571428,
+        "std": 0.24531597433401414,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AcceptedCmp2": {
+        "count": 2240.0,
+        "mean": 0.013392857142857142,
+        "std": 0.1149756062554841,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Complain": {
+        "count": 2240.0,
+        "mean": 0.009375,
+        "std": 0.09639116794449755,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "Z_CostContact": {
+        "count": 2240.0,
+        "mean": 3.0,
+        "std": 0.0,
+        "min": 3.0,
+        "25%": 3.0,
+        "50%": 3.0,
+        "75%": 3.0,
+        "max": 3.0
+      },
+      "Z_Revenue": {
+        "count": 2240.0,
+        "mean": 11.0,
+        "std": 0.0,
+        "min": 11.0,
+        "25%": 11.0,
+        "50%": 11.0,
+        "75%": 11.0,
+        "max": 11.0
+      },
+      "Response": {
+        "count": 2240.0,
+        "mean": 0.14910714285714285,
+        "std": 0.35627358640847917,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "categorical_distributions": {
+      "Education": {
+        "Graduation": 1127,
+        "PhD": 486,
+        "Master": 370,
+        "2n Cycle": 203,
+        "Basic": 54
+      },
+      "Marital_Status": {
+        "Married": 864,
+        "Together": 580,
+        "Single": 480,
+        "Divorced": 232,
+        "Widow": 77,
+        "Alone": 3,
+        "Absurd": 2,
+        "YOLO": 2
+      },
+      "Dt_Customer": {
+        "31-08-2012": 12,
+        "12-05-2014": 11,
+        "12-09-2012": 11,
+        "14-02-2013": 11,
+        "22-05-2014": 10,
+        "20-08-2013": 10,
+        "02-01-2013": 9,
+        "29-10-2012": 9,
+        "23-03-2014": 9,
+        "01-03-2014": 9
+      }
+    },
+    "potential_targets": [
+      "Response"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "Month_Value_1.csv": {
+    "filename": "Month_Value_1.csv",
+    "format": ".csv",
+    "rows": 96,
+    "columns": 5,
+    "column_names": [
+      "Period",
+      "Revenue",
+      "Sales_quantity",
+      "Average_cost",
+      "The_average_annual_payroll_of_the_region"
+    ],
+    "data_types": {
+      "Period": "str",
+      "Revenue": "float64",
+      "Sales_quantity": "float64",
+      "Average_cost": "float64",
+      "The_average_annual_payroll_of_the_region": "float64"
+    },
+    "missing_value_counts": {
+      "Period": 0,
+      "Revenue": 32,
+      "Sales_quantity": 32,
+      "Average_cost": 32,
+      "The_average_annual_payroll_of_the_region": 32
+    },
+    "missing_percentages": {
+      "Period": 0.0,
+      "Revenue": 33.3333,
+      "Sales_quantity": 33.3333,
+      "Average_cost": 33.3333,
+      "The_average_annual_payroll_of_the_region": 33.3333
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "Period": 96,
+      "Revenue": 64,
+      "Sales_quantity": 64,
+      "Average_cost": 64,
+      "The_average_annual_payroll_of_the_region": 6
+    },
+    "numerical_descriptive_statistics": {
+      "Revenue": {
+        "count": 64.0,
+        "mean": 32360452.25942575,
+        "std": 11641498.538631238,
+        "min": 14021479.611678,
+        "25%": 22426546.786496,
+        "50%": 32090875.09585,
+        "75%": 39929985.08905,
+        "max": 58756473.6608
+      },
+      "Sales_quantity": {
+        "count": 64.0,
+        "mean": 19197.375,
+        "std": 6591.287256554117,
+        "min": 8314.0,
+        "25%": 15065.5,
+        "50%": 18368.0,
+        "75%": 22856.25,
+        "max": 38069.0
+      },
+      "Average_cost": {
+        "count": 64.0,
+        "mean": 1695.0611591371598,
+        "std": 296.8447927540013,
+        "min": 1110.57680508126,
+        "25%": 1499.14284143212,
+        "50%": 1654.3997978603402,
+        "75%": 1916.4010955503,
+        "max": 2559.32818390964
+      },
+      "The_average_annual_payroll_of_the_region": {
+        "count": 64.0,
+        "mean": 28690829.625,
+        "std": 1057190.521818245,
+        "min": 27406473.0,
+        "25%": 27828571.0,
+        "50%": 28197847.0,
+        "75%": 29878525.0,
+        "max": 30024676.0
+      }
+    },
+    "categorical_distributions": {
+      "Period": {
+        "01.01.2015": 1,
+        "01.02.2015": 1,
+        "01.03.2015": 1,
+        "01.04.2015": 1,
+        "01.05.2015": 1,
+        "01.06.2015": 1,
+        "01.07.2015": 1,
+        "01.08.2015": 1,
+        "01.09.2015": 1,
+        "01.10.2015": 1
+      }
+    },
+    "potential_targets": [
+      "Revenue"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "olist_closed_deals_dataset.csv": {
+    "filename": "olist_closed_deals_dataset.csv",
+    "format": ".csv",
+    "rows": 842,
+    "columns": 14,
+    "column_names": [
+      "mql_id",
+      "seller_id",
+      "sdr_id",
+      "sr_id",
+      "won_date",
+      "business_segment",
+      "lead_type",
+      "lead_behaviour_profile",
+      "has_company",
+      "has_gtin",
+      "average_stock",
+      "business_type",
+      "declared_product_catalog_size",
+      "declared_monthly_revenue"
+    ],
+    "data_types": {
+      "mql_id": "str",
+      "seller_id": "str",
+      "sdr_id": "str",
+      "sr_id": "str",
+      "won_date": "str",
+      "business_segment": "str",
+      "lead_type": "str",
+      "lead_behaviour_profile": "str",
+      "has_company": "object",
+      "has_gtin": "object",
+      "average_stock": "str",
+      "business_type": "str",
+      "declared_product_catalog_size": "float64",
+      "declared_monthly_revenue": "float64"
+    },
+    "missing_value_counts": {
+      "mql_id": 0,
+      "seller_id": 0,
+      "sdr_id": 0,
+      "sr_id": 0,
+      "won_date": 0,
+      "business_segment": 1,
+      "lead_type": 6,
+      "lead_behaviour_profile": 177,
+      "has_company": 779,
+      "has_gtin": 778,
+      "average_stock": 776,
+      "business_type": 10,
+      "declared_product_catalog_size": 773,
+      "declared_monthly_revenue": 0
+    },
+    "missing_percentages": {
+      "mql_id": 0.0,
+      "seller_id": 0.0,
+      "sdr_id": 0.0,
+      "sr_id": 0.0,
+      "won_date": 0.0,
+      "business_segment": 0.1188,
+      "lead_type": 0.7126,
+      "lead_behaviour_profile": 21.0214,
+      "has_company": 92.5178,
+      "has_gtin": 92.399,
+      "average_stock": 92.1615,
+      "business_type": 1.1876,
+      "declared_product_catalog_size": 91.8052,
+      "declared_monthly_revenue": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "mql_id": 842,
+      "seller_id": 842,
+      "sdr_id": 32,
+      "sr_id": 22,
+      "won_date": 824,
+      "business_segment": 33,
+      "lead_type": 8,
+      "lead_behaviour_profile": 9,
+      "has_company": 2,
+      "has_gtin": 2,
+      "average_stock": 6,
+      "business_type": 3,
+      "declared_product_catalog_size": 33,
+      "declared_monthly_revenue": 27
+    },
+    "numerical_descriptive_statistics": {
+      "declared_product_catalog_size": {
+        "count": 69.0,
+        "mean": 233.02898550724638,
+        "std": 352.3805584464252,
+        "min": 1.0,
+        "25%": 30.0,
+        "50%": 100.0,
+        "75%": 300.0,
+        "max": 2000.0
+      },
+      "declared_monthly_revenue": {
+        "count": 842.0,
+        "mean": 73377.67933491686,
+        "std": 1744799.1768914338,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 50000000.0
+      }
+    },
+    "categorical_distributions": {
+      "mql_id": {
+        "5420aad7fec3549a85876ba1c529bd84": 1,
+        "a555fb36b9368110ede0f043dfc3b9a0": 1,
+        "327174d3648a2d047e8940d7d15204ca": 1,
+        "f5fee8f7da74f4887f5bcae2bafb6dd6": 1,
+        "ffe640179b554e295c167a2f6be528e0": 1,
+        "b94fba7670eeb44dce2a0d8eb790e9f5": 1,
+        "c3e30ed7ac989117c7e1e719b4ac128f": 1,
+        "b02c89251106e1fdd9d92744be9f94f2": 1,
+        "a90a37898cc5f2718385a2fb981caaff": 1,
+        "0173e8d8b1d94a355b440fb67388f532": 1
+      },
+      "seller_id": {
+        "2c43fb513632d29b3b58df74816f1b06": 1,
+        "bbb7d7893a450660432ea6652310ebb7": 1,
+        "612170e34b97004b3ba37eae81836b4c": 1,
+        "21e1781e36faf92725dde4730a88ca0f": 1,
+        "ed8cb7b190ceb6067227478e48cf8dde": 1,
+        "1c742ac33582852aaf3bcfbf5893abcf": 1,
+        "92d7568ad0c5c76fd7d341b2d46f24d6": 1,
+        "44ed138eca6214d572ce1d813fb0049b": 1,
+        "0b28859cd04d23edefee9c591fb03cd8": 1,
+        "87d73636a3acf123e842bb890a4db036": 1
+      },
+      "sdr_id": {
+        "4b339f9567d060bcea4f5136b9f5949e": 140,
+        "068066e24f0c643eb1d089c7dd20cd73": 81,
+        "56bf83c4bb35763a51c2baab501b4c67": 74,
+        "9d12ef1a7eca3ec58c545c678af7869c": 66,
+        "a8387c01a09e99ce014107505b92388c": 59,
+        "9e4d1098a3b0f5da39b0bc48f9876645": 55,
+        "de63de0d10a6012430098db33c679b0b": 53,
+        "370c9f455f93a9a96cbe9bea48e70033": 51,
+        "09285259593c61296eef10c734121d5b": 42,
+        "f42a2bd194f7802ab052a815c8de65b7": 42
+      },
+      "sr_id": {
+        "4ef15afb4b2723d8f3d81e51ec7afefe": 133,
+        "d3d1e91a157ea7f90548eef82f1955e3": 82,
+        "6565aa9ce3178a5caf6171827af3a9ba": 74,
+        "85fc447d336637ba1df43e793199fbc8": 64,
+        "495d4e95a8cf8bbf8b432b612a2aa328": 63,
+        "2695de1affa7750089c0455f8ce27021": 59,
+        "fbf4aef3f6915dc0c3c97d6812522f6a": 59,
+        "de63de0d10a6012430098db33c679b0b": 53,
+        "9ae085775a198122c5586fa830ff7f2b": 51,
+        "c638112b43f1d1b86dcabb0da720c901": 36
+      },
+      "won_date": {
+        "2018-05-04 03:00:00": 6,
+        "2018-04-24 03:00:00": 4,
+        "2018-03-27 03:00:00": 3,
+        "2018-04-13 03:00:00": 3,
+        "2018-04-20 03:00:00": 2,
+        "2018-04-30 03:00:00": 2,
+        "2018-02-28 03:00:00": 2,
+        "2018-04-27 03:00:00": 2,
+        "2018-01-19 02:00:00": 2,
+        "2018-01-22 02:00:00": 2
+      },
+      "business_segment": {
+        "home_decor": 105,
+        "health_beauty": 93,
+        "car_accessories": 77,
+        "household_utilities": 71,
+        "construction_tools_house_garden": 69,
+        "audio_video_electronics": 64,
+        "computers": 34,
+        "pet": 30,
+        "food_supplement": 28,
+        "food_drink": 26
+      },
+      "lead_type": {
+        "online_medium": 332,
+        "online_big": 126,
+        "industry": 123,
+        "offline": 104,
+        "online_small": 77,
+        "online_beginner": 57,
+        "online_top": 14,
+        "nan": 6,
+        "other": 3
+      },
+      "lead_behaviour_profile": {
+        "cat": 407,
+        "nan": 177,
+        "eagle": 123,
+        "wolf": 95,
+        "shark": 24,
+        "cat, wolf": 8,
+        "eagle, wolf": 3,
+        "eagle, cat": 3,
+        "shark, cat": 1,
+        "shark, wolf": 1
+      },
+      "has_company": {
+        "nan": 779,
+        "True": 58,
+        "False": 5
+      },
+      "has_gtin": {
+        "nan": 778,
+        "True": 54,
+        "False": 10
+      },
+      "average_stock": {
+        "nan": 776,
+        "5-20": 22,
+        "50-200": 15,
+        "1-5": 10,
+        "20-50": 8,
+        "200+": 7,
+        "unknown": 4
+      },
+      "business_type": {
+        "reseller": 587,
+        "manufacturer": 242,
+        "nan": 10,
+        "other": 3
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "clustering"
+    ],
+    "quality_issues": [
+      "missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "olist_customers_dataset.csv": {
+    "filename": "olist_customers_dataset.csv",
+    "format": ".csv",
+    "rows": 99441,
+    "columns": 5,
+    "column_names": [
+      "customer_id",
+      "customer_unique_id",
+      "customer_zip_code_prefix",
+      "customer_city",
+      "customer_state"
+    ],
+    "data_types": {
+      "customer_id": "str",
+      "customer_unique_id": "str",
+      "customer_zip_code_prefix": "int64",
+      "customer_city": "str",
+      "customer_state": "str"
+    },
+    "missing_value_counts": {
+      "customer_id": 0,
+      "customer_unique_id": 0,
+      "customer_zip_code_prefix": 0,
+      "customer_city": 0,
+      "customer_state": 0
+    },
+    "missing_percentages": {
+      "customer_id": 0.0,
+      "customer_unique_id": 0.0,
+      "customer_zip_code_prefix": 0.0,
+      "customer_city": 0.0,
+      "customer_state": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "customer_id": 99441,
+      "customer_unique_id": 96096,
+      "customer_zip_code_prefix": 14994,
+      "customer_city": 4119,
+      "customer_state": 27
+    },
+    "numerical_descriptive_statistics": {
+      "customer_zip_code_prefix": {
+        "count": 99441.0,
+        "mean": 35137.47458291851,
+        "std": 29797.938996206114,
+        "min": 1003.0,
+        "25%": 11347.0,
+        "50%": 24416.0,
+        "75%": 58900.0,
+        "max": 99990.0
+      }
+    },
+    "categorical_distributions": {
+      "customer_id": {
+        "06b8999e2fba1a1fbc88172c00ba8bc7": 1,
+        "18955e83d337fd6b2def6b18a428ac77": 1,
+        "4e7b3e00288586ebd08712fdd0374a03": 1,
+        "b2b6027bc5c5109e529d4dc6358b12c3": 1,
+        "4f2d8ab171c80ec8364f7c12e35b23ad": 1,
+        "879864dab9bc3047522c92c82e1212b8": 1,
+        "fd826e7cf63160e536e0908c76c3f441": 1,
+        "5e274e7a0c3809e14aba7ad5aae0d407": 1,
+        "5adf08e34b2e993982a47070956c5c65": 1,
+        "4b7139f34592b3a31687243a302fa75b": 1
+      },
+      "customer_unique_id": {
+        "8d50f5eadf50201ccdcedfb9e2ac8455": 17,
+        "3e43e6105506432c953e165fb2acf44c": 9,
+        "1b6c7548a2a1f9037c1fd3ddfed95f33": 7,
+        "6469f99c1f9dfae7733b25662e7f1782": 7,
+        "ca77025e7201e3b30c44b472ff346268": 7,
+        "47c1a3033b8b77b3ab6e109eb4d5fdf3": 6,
+        "dc813062e0fc23409cd255f7f53c7074": 6,
+        "63cfc61cee11cbe306bff5857d00bfe4": 6,
+        "f0e310a6839dce9de1638e0fe5ab282a": 6,
+        "de34b16117594161a6a89c50b289d35a": 6
+      },
+      "customer_city": {
+        "sao paulo": 15540,
+        "rio de janeiro": 6882,
+        "belo horizonte": 2773,
+        "brasilia": 2131,
+        "curitiba": 1521,
+        "campinas": 1444,
+        "porto alegre": 1379,
+        "salvador": 1245,
+        "guarulhos": 1189,
+        "sao bernardo do campo": 938
+      },
+      "customer_state": {
+        "SP": 41746,
+        "RJ": 12852,
+        "MG": 11635,
+        "RS": 5466,
+        "PR": 5045,
+        "SC": 3637,
+        "BA": 3380,
+        "DF": 2140,
+        "ES": 2033,
+        "GO": 2020
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "not applicable"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "online_shoppers_intention.csv": {
+    "filename": "online_shoppers_intention.csv",
+    "format": ".csv",
+    "rows": 12330,
+    "columns": 18,
+    "column_names": [
+      "Administrative",
+      "Administrative_Duration",
+      "Informational",
+      "Informational_Duration",
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "BounceRates",
+      "ExitRates",
+      "PageValues",
+      "SpecialDay",
+      "Month",
+      "OperatingSystems",
+      "Browser",
+      "Region",
+      "TrafficType",
+      "VisitorType",
+      "Weekend",
+      "Revenue"
+    ],
+    "data_types": {
+      "Administrative": "int64",
+      "Administrative_Duration": "float64",
+      "Informational": "int64",
+      "Informational_Duration": "float64",
+      "ProductRelated": "int64",
+      "ProductRelated_Duration": "float64",
+      "BounceRates": "float64",
+      "ExitRates": "float64",
+      "PageValues": "float64",
+      "SpecialDay": "float64",
+      "Month": "str",
+      "OperatingSystems": "int64",
+      "Browser": "int64",
+      "Region": "int64",
+      "TrafficType": "int64",
+      "VisitorType": "str",
+      "Weekend": "bool",
+      "Revenue": "bool"
+    },
+    "missing_value_counts": {
+      "Administrative": 0,
+      "Administrative_Duration": 0,
+      "Informational": 0,
+      "Informational_Duration": 0,
+      "ProductRelated": 0,
+      "ProductRelated_Duration": 0,
+      "BounceRates": 0,
+      "ExitRates": 0,
+      "PageValues": 0,
+      "SpecialDay": 0,
+      "Month": 0,
+      "OperatingSystems": 0,
+      "Browser": 0,
+      "Region": 0,
+      "TrafficType": 0,
+      "VisitorType": 0,
+      "Weekend": 0,
+      "Revenue": 0
+    },
+    "missing_percentages": {
+      "Administrative": 0.0,
+      "Administrative_Duration": 0.0,
+      "Informational": 0.0,
+      "Informational_Duration": 0.0,
+      "ProductRelated": 0.0,
+      "ProductRelated_Duration": 0.0,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "PageValues": 0.0,
+      "SpecialDay": 0.0,
+      "Month": 0.0,
+      "OperatingSystems": 0.0,
+      "Browser": 0.0,
+      "Region": 0.0,
+      "TrafficType": 0.0,
+      "VisitorType": 0.0,
+      "Weekend": 0.0,
+      "Revenue": 0.0
+    },
+    "duplicate_rows": 125,
+    "unique_value_counts": {
+      "Administrative": 27,
+      "Administrative_Duration": 3335,
+      "Informational": 17,
+      "Informational_Duration": 1258,
+      "ProductRelated": 311,
+      "ProductRelated_Duration": 9551,
+      "BounceRates": 1872,
+      "ExitRates": 4777,
+      "PageValues": 2704,
+      "SpecialDay": 6,
+      "Month": 10,
+      "OperatingSystems": 8,
+      "Browser": 13,
+      "Region": 9,
+      "TrafficType": 20,
+      "VisitorType": 3,
+      "Weekend": 2,
+      "Revenue": 2
+    },
+    "numerical_descriptive_statistics": {
+      "Administrative": {
+        "count": 12330.0,
+        "mean": 2.3151662611516626,
+        "std": 3.3217841061569113,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 4.0,
+        "max": 27.0
+      },
+      "Administrative_Duration": {
+        "count": 12330.0,
+        "mean": 80.81861053933592,
+        "std": 176.77910747048634,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 7.5,
+        "75%": 93.25625,
+        "max": 3398.75
+      },
+      "Informational": {
+        "count": 12330.0,
+        "mean": 0.5035685320356853,
+        "std": 1.270156425983391,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 24.0
+      },
+      "Informational_Duration": {
+        "count": 12330.0,
+        "mean": 34.47239792772304,
+        "std": 140.74929442219795,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 2549.375
+      },
+      "ProductRelated": {
+        "count": 12330.0,
+        "mean": 31.731467964314678,
+        "std": 44.47550330493652,
+        "min": 0.0,
+        "25%": 7.0,
+        "50%": 18.0,
+        "75%": 38.0,
+        "max": 705.0
+      },
+      "ProductRelated_Duration": {
+        "count": 12330.0,
+        "mean": 1194.7462199688268,
+        "std": 1913.6692878720035,
+        "min": 0.0,
+        "25%": 184.1375,
+        "50%": 598.9369047499999,
+        "75%": 1464.1572135000001,
+        "max": 63973.52223
+      },
+      "BounceRates": {
+        "count": 12330.0,
+        "mean": 0.02219138047072182,
+        "std": 0.048488321806260656,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0031124675,
+        "75%": 0.016812558499999998,
+        "max": 0.2
+      },
+      "ExitRates": {
+        "count": 12330.0,
+        "mean": 0.04307279776650446,
+        "std": 0.048596540551443565,
+        "min": 0.0,
+        "25%": 0.014285714,
+        "50%": 0.0251564025,
+        "75%": 0.05,
+        "max": 0.2
+      },
+      "PageValues": {
+        "count": 12330.0,
+        "mean": 5.889257862693593,
+        "std": 18.568436607806525,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 361.7637419
+      },
+      "SpecialDay": {
+        "count": 12330.0,
+        "mean": 0.061427412814274114,
+        "std": 0.19891727315262864,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "OperatingSystems": {
+        "count": 12330.0,
+        "mean": 2.124006488240065,
+        "std": 0.9113248287106649,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 8.0
+      },
+      "Browser": {
+        "count": 12330.0,
+        "mean": 2.357096512570965,
+        "std": 1.7172766755534394,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.0,
+        "75%": 2.0,
+        "max": 13.0
+      },
+      "Region": {
+        "count": 12330.0,
+        "mean": 3.1473641524736413,
+        "std": 2.4015912367437138,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 9.0
+      },
+      "TrafficType": {
+        "count": 12330.0,
+        "mean": 4.069586374695864,
+        "std": 4.025169160452515,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.0,
+        "75%": 4.0,
+        "max": 20.0
+      }
+    },
+    "categorical_distributions": {
+      "Month": {
+        "May": 3364,
+        "Nov": 2998,
+        "Mar": 1907,
+        "Dec": 1727,
+        "Oct": 549,
+        "Sep": 448,
+        "Aug": 433,
+        "Jul": 432,
+        "June": 288,
+        "Feb": 184
+      },
+      "VisitorType": {
+        "Returning_Visitor": 10551,
+        "New_Visitor": 1694,
+        "Other": 85
+      },
+      "Weekend": {
+        "False": 9462,
+        "True": 2868
+      },
+      "Revenue": {
+        "False": 10422,
+        "True": 1908
+      }
+    },
+    "potential_targets": [
+      "Revenue"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "retail_sales.csv": {
+    "filename": "retail_sales.csv",
+    "format": ".csv",
+    "rows": 4565000,
+    "columns": 8,
+    "column_names": [
+      "date",
+      "store_id",
+      "item_id",
+      "sales",
+      "price",
+      "promo",
+      "weekday",
+      "month"
+    ],
+    "data_types": {
+      "date": "str",
+      "store_id": "str",
+      "item_id": "str",
+      "sales": "int64",
+      "price": "float64",
+      "promo": "int64",
+      "weekday": "int64",
+      "month": "int64"
+    },
+    "missing_value_counts": {
+      "date": 0,
+      "store_id": 0,
+      "item_id": 0,
+      "sales": 0,
+      "price": 0,
+      "promo": 0,
+      "weekday": 0,
+      "month": 0
+    },
+    "missing_percentages": {
+      "date": 0.0,
+      "store_id": 0.0,
+      "item_id": 0.0,
+      "sales": 0.0,
+      "price": 0.0,
+      "promo": 0.0,
+      "weekday": 0.0,
+      "month": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "date": 1826,
+      "store_id": 50,
+      "item_id": 50,
+      "sales": 139,
+      "price": 3798,
+      "promo": 2,
+      "weekday": 7,
+      "month": 12
+    },
+    "numerical_descriptive_statistics": {
+      "sales": {
+        "count": 4565000.0,
+        "mean": 29.264660240963856,
+        "std": 15.009956693115667,
+        "min": 0.0,
+        "25%": 18.0,
+        "50%": 27.0,
+        "75%": 38.0,
+        "max": 139.0
+      },
+      "price": {
+        "count": 4565000.0,
+        "mean": 53.993231483023,
+        "std": 25.784608315986237,
+        "min": 8.02,
+        "25%": 31.97,
+        "50%": 53.52,
+        "75%": 75.36,
+        "max": 99.99
+      },
+      "promo": {
+        "count": 4565000.0,
+        "mean": 0.0999986856516977,
+        "std": 0.29999828038612014,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "weekday": {
+        "count": 4565000.0,
+        "mean": 3.001642935377875,
+        "std": 1.9993148703407184,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 3.0,
+        "75%": 5.0,
+        "max": 6.0
+      },
+      "month": {
+        "count": 4565000.0,
+        "mean": 6.52354874041621,
+        "std": 3.448533520182496,
+        "min": 1.0,
+        "25%": 4.0,
+        "50%": 7.0,
+        "75%": 10.0,
+        "max": 12.0
+      }
+    },
+    "categorical_distributions": {
+      "date": {
+        "2019-01-01": 2500,
+        "2019-01-02": 2500,
+        "2019-01-03": 2500,
+        "2019-01-04": 2500,
+        "2019-01-05": 2500,
+        "2019-01-06": 2500,
+        "2019-01-07": 2500,
+        "2019-01-08": 2500,
+        "2019-01-09": 2500,
+        "2019-01-10": 2500
+      },
+      "store_id": {
+        "store_1": 91300,
+        "store_2": 91300,
+        "store_3": 91300,
+        "store_4": 91300,
+        "store_5": 91300,
+        "store_6": 91300,
+        "store_7": 91300,
+        "store_8": 91300,
+        "store_9": 91300,
+        "store_10": 91300
+      },
+      "item_id": {
+        "item_1": 91300,
+        "item_2": 91300,
+        "item_3": 91300,
+        "item_4": 91300,
+        "item_5": 91300,
+        "item_6": 91300,
+        "item_7": 91300,
+        "item_8": 91300,
+        "item_9": 91300,
+        "item_10": 91300
+      }
+    },
+    "potential_targets": [
+      "sales"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "sample_items.csv": {
+    "filename": "sample_items.csv",
+    "format": ".csv",
+    "rows": 301,
+    "columns": 4,
+    "column_names": [
+      "item_id",
+      "dept_id",
+      "tier",
+      "total"
+    ],
+    "data_types": {
+      "item_id": "str",
+      "dept_id": "str",
+      "tier": "str",
+      "total": "int64"
+    },
+    "missing_value_counts": {
+      "item_id": 0,
+      "dept_id": 0,
+      "tier": 0,
+      "total": 0
+    },
+    "missing_percentages": {
+      "item_id": 0.0,
+      "dept_id": 0.0,
+      "tier": 0.0,
+      "total": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "item_id": 301,
+      "dept_id": 7,
+      "tier": 3,
+      "total": 297
+    },
+    "numerical_descriptive_statistics": {
+      "total": {
+        "count": 301.0,
+        "mean": 7793.308970099668,
+        "std": 14896.378818834439,
+        "min": 2.0,
+        "25%": 1420.0,
+        "50%": 3186.0,
+        "75%": 7366.0,
+        "max": 145912.0
+      }
+    },
+    "categorical_distributions": {
+      "item_id": {
+        "FOODS_1_018": 1,
+        "FOODS_1_196": 1,
+        "FOODS_1_047": 1,
+        "FOODS_1_004": 1,
+        "FOODS_1_085": 1,
+        "FOODS_1_161": 1,
+        "FOODS_1_031": 1,
+        "FOODS_1_017": 1,
+        "FOODS_1_008": 1,
+        "FOODS_1_212": 1
+      },
+      "dept_id": {
+        "FOODS_3": 81,
+        "HOUSEHOLD_1": 52,
+        "HOUSEHOLD_2": 51,
+        "HOBBIES_1": 42,
+        "FOODS_2": 39,
+        "FOODS_1": 21,
+        "HOBBIES_2": 15
+      },
+      "tier": {
+        "high": 101,
+        "low": 100,
+        "mid": 100
+      }
+    },
+    "potential_targets": [],
+    "potential_tasks": [
+      "descriptive analysis",
+      "not applicable"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "SampleSuperstore.csv": {
+    "filename": "SampleSuperstore.csv",
+    "format": ".csv",
+    "rows": 9994,
+    "columns": 13,
+    "column_names": [
+      "Ship Mode",
+      "Segment",
+      "Country",
+      "City",
+      "State",
+      "Postal Code",
+      "Region",
+      "Category",
+      "Sub-Category",
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Profit"
+    ],
+    "data_types": {
+      "Ship Mode": "str",
+      "Segment": "str",
+      "Country": "str",
+      "City": "str",
+      "State": "str",
+      "Postal Code": "int64",
+      "Region": "str",
+      "Category": "str",
+      "Sub-Category": "str",
+      "Sales": "float64",
+      "Quantity": "int64",
+      "Discount": "float64",
+      "Profit": "float64"
+    },
+    "missing_value_counts": {
+      "Ship Mode": 0,
+      "Segment": 0,
+      "Country": 0,
+      "City": 0,
+      "State": 0,
+      "Postal Code": 0,
+      "Region": 0,
+      "Category": 0,
+      "Sub-Category": 0,
+      "Sales": 0,
+      "Quantity": 0,
+      "Discount": 0,
+      "Profit": 0
+    },
+    "missing_percentages": {
+      "Ship Mode": 0.0,
+      "Segment": 0.0,
+      "Country": 0.0,
+      "City": 0.0,
+      "State": 0.0,
+      "Postal Code": 0.0,
+      "Region": 0.0,
+      "Category": 0.0,
+      "Sub-Category": 0.0,
+      "Sales": 0.0,
+      "Quantity": 0.0,
+      "Discount": 0.0,
+      "Profit": 0.0
+    },
+    "duplicate_rows": 17,
+    "unique_value_counts": {
+      "Ship Mode": 4,
+      "Segment": 3,
+      "Country": 1,
+      "City": 531,
+      "State": 49,
+      "Postal Code": 631,
+      "Region": 4,
+      "Category": 3,
+      "Sub-Category": 17,
+      "Sales": 5825,
+      "Quantity": 14,
+      "Discount": 12,
+      "Profit": 7287
+    },
+    "numerical_descriptive_statistics": {
+      "Postal Code": {
+        "count": 9994.0,
+        "mean": 55190.3794276566,
+        "std": 32063.69335036448,
+        "min": 1040.0,
+        "25%": 23223.0,
+        "50%": 56430.5,
+        "75%": 90008.0,
+        "max": 99301.0
+      },
+      "Sales": {
+        "count": 9994.0,
+        "mean": 229.85800083049827,
+        "std": 623.2451005086808,
+        "min": 0.444,
+        "25%": 17.28,
+        "50%": 54.489999999999995,
+        "75%": 209.94,
+        "max": 22638.48
+      },
+      "Quantity": {
+        "count": 9994.0,
+        "mean": 3.789573744246548,
+        "std": 2.2251096911414,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 5.0,
+        "max": 14.0
+      },
+      "Discount": {
+        "count": 9994.0,
+        "mean": 0.1562027216329798,
+        "std": 0.20645196782571615,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.2,
+        "75%": 0.2,
+        "max": 0.8
+      },
+      "Profit": {
+        "count": 9994.0,
+        "mean": 28.65689630778467,
+        "std": 234.2601076909573,
+        "min": -6599.978,
+        "25%": 1.72875,
+        "50%": 8.6665,
+        "75%": 29.364,
+        "max": 8399.976
+      }
+    },
+    "categorical_distributions": {
+      "Ship Mode": {
+        "Standard Class": 5968,
+        "Second Class": 1945,
+        "First Class": 1538,
+        "Same Day": 543
+      },
+      "Segment": {
+        "Consumer": 5191,
+        "Corporate": 3020,
+        "Home Office": 1783
+      },
+      "Country": {
+        "United States": 9994
+      },
+      "City": {
+        "New York City": 915,
+        "Los Angeles": 747,
+        "Philadelphia": 537,
+        "San Francisco": 510,
+        "Seattle": 428,
+        "Houston": 377,
+        "Chicago": 314,
+        "Columbus": 222,
+        "San Diego": 170,
+        "Springfield": 163
+      },
+      "State": {
+        "California": 2001,
+        "New York": 1128,
+        "Texas": 985,
+        "Pennsylvania": 587,
+        "Washington": 506,
+        "Illinois": 492,
+        "Ohio": 469,
+        "Florida": 383,
+        "Michigan": 255,
+        "North Carolina": 249
+      },
+      "Region": {
+        "West": 3203,
+        "East": 2848,
+        "Central": 2323,
+        "South": 1620
+      },
+      "Category": {
+        "Office Supplies": 6026,
+        "Furniture": 2121,
+        "Technology": 1847
+      },
+      "Sub-Category": {
+        "Binders": 1523,
+        "Paper": 1370,
+        "Furnishings": 957,
+        "Phones": 889,
+        "Storage": 846,
+        "Art": 796,
+        "Accessories": 775,
+        "Chairs": 617,
+        "Appliances": 466,
+        "Labels": 364
+      }
+    },
+    "potential_targets": [
+      "Sales",
+      "Profit"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  },
+  "telecom_churn.csv": {
+    "filename": "telecom_churn.csv",
+    "format": ".csv",
+    "rows": 3333,
+    "columns": 11,
+    "column_names": [
+      "Churn",
+      "AccountWeeks",
+      "ContractRenewal",
+      "DataPlan",
+      "DataUsage",
+      "CustServCalls",
+      "DayMins",
+      "DayCalls",
+      "MonthlyCharge",
+      "OverageFee",
+      "RoamMins"
+    ],
+    "data_types": {
+      "Churn": "int64",
+      "AccountWeeks": "int64",
+      "ContractRenewal": "int64",
+      "DataPlan": "int64",
+      "DataUsage": "float64",
+      "CustServCalls": "int64",
+      "DayMins": "float64",
+      "DayCalls": "int64",
+      "MonthlyCharge": "float64",
+      "OverageFee": "float64",
+      "RoamMins": "float64"
+    },
+    "missing_value_counts": {
+      "Churn": 0,
+      "AccountWeeks": 0,
+      "ContractRenewal": 0,
+      "DataPlan": 0,
+      "DataUsage": 0,
+      "CustServCalls": 0,
+      "DayMins": 0,
+      "DayCalls": 0,
+      "MonthlyCharge": 0,
+      "OverageFee": 0,
+      "RoamMins": 0
+    },
+    "missing_percentages": {
+      "Churn": 0.0,
+      "AccountWeeks": 0.0,
+      "ContractRenewal": 0.0,
+      "DataPlan": 0.0,
+      "DataUsage": 0.0,
+      "CustServCalls": 0.0,
+      "DayMins": 0.0,
+      "DayCalls": 0.0,
+      "MonthlyCharge": 0.0,
+      "OverageFee": 0.0,
+      "RoamMins": 0.0
+    },
+    "duplicate_rows": 0,
+    "unique_value_counts": {
+      "Churn": 2,
+      "AccountWeeks": 212,
+      "ContractRenewal": 2,
+      "DataPlan": 2,
+      "DataUsage": 174,
+      "CustServCalls": 10,
+      "DayMins": 1667,
+      "DayCalls": 119,
+      "MonthlyCharge": 627,
+      "OverageFee": 1024,
+      "RoamMins": 162
+    },
+    "numerical_descriptive_statistics": {
+      "Churn": {
+        "count": 3333.0,
+        "mean": 0.14491449144914492,
+        "std": 0.352067423624126,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "AccountWeeks": {
+        "count": 3333.0,
+        "mean": 101.06480648064806,
+        "std": 39.822105928595604,
+        "min": 1.0,
+        "25%": 74.0,
+        "50%": 101.0,
+        "75%": 127.0,
+        "max": 243.0
+      },
+      "ContractRenewal": {
+        "count": 3333.0,
+        "mean": 0.903090309030903,
+        "std": 0.29587914548441485,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "DataPlan": {
+        "count": 3333.0,
+        "mean": 0.27662766276627665,
+        "std": 0.4473978703800635,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "DataUsage": {
+        "count": 3333.0,
+        "mean": 0.8164746474647464,
+        "std": 1.2726680386915497,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.78,
+        "max": 5.4
+      },
+      "CustServCalls": {
+        "count": 3333.0,
+        "mean": 1.5628562856285628,
+        "std": 1.3154910448664767,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 9.0
+      },
+      "DayMins": {
+        "count": 3333.0,
+        "mean": 179.77509750975094,
+        "std": 54.46738920237137,
+        "min": 0.0,
+        "25%": 143.7,
+        "50%": 179.4,
+        "75%": 216.4,
+        "max": 350.8
+      },
+      "DayCalls": {
+        "count": 3333.0,
+        "mean": 100.43564356435644,
+        "std": 20.069084207300897,
+        "min": 0.0,
+        "25%": 87.0,
+        "50%": 101.0,
+        "75%": 114.0,
+        "max": 165.0
+      },
+      "MonthlyCharge": {
+        "count": 3333.0,
+        "mean": 56.3051605160516,
+        "std": 16.42603169297468,
+        "min": 14.0,
+        "25%": 45.0,
+        "50%": 53.5,
+        "75%": 66.2,
+        "max": 111.3
+      },
+      "OverageFee": {
+        "count": 3333.0,
+        "mean": 10.051488148814881,
+        "std": 2.5357119078448953,
+        "min": 0.0,
+        "25%": 8.33,
+        "50%": 10.07,
+        "75%": 11.77,
+        "max": 18.19
+      },
+      "RoamMins": {
+        "count": 3333.0,
+        "mean": 10.237293729372938,
+        "std": 2.791839548408416,
+        "min": 0.0,
+        "25%": 8.5,
+        "50%": 10.3,
+        "75%": 12.1,
+        "max": 20.0
+      }
+    },
+    "categorical_distributions": {},
+    "potential_targets": [
+      "Churn"
+    ],
+    "potential_tasks": [
+      "classification",
+      "clustering"
+    ],
+    "quality_issues": [
+      "no_missing_values",
+      "no_duplicate_rows"
+    ],
+    "data_access": "raw file read-only"
+  }
+}

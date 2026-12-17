@@ -1,0 +1,98 @@
+[
+  {
+    "filename": "Customer Churn.csv",
+    "format": ".csv",
+    "rows": 3150,
+    "columns": 16
+  },
+  {
+    "filename": "customer_churn_dataset-testing-master.csv",
+    "format": ".csv",
+    "rows": 64374,
+    "columns": 12
+  },
+  {
+    "filename": "customer_personality_clean.csv",
+    "format": ".csv",
+    "rows": 2240,
+    "columns": 28
+  },
+  {
+    "filename": "grocery_chain_data.csv",
+    "format": ".csv",
+    "rows": 1980,
+    "columns": 11
+  },
+  {
+    "filename": "item_categories_en.csv",
+    "format": ".csv",
+    "rows": 84,
+    "columns": 2
+  },
+  {
+    "filename": "M5 sampled test.csv",
+    "format": ".csv",
+    "rows": 3640,
+    "columns": 8
+  },
+  {
+    "filename": "Mall_Customers.csv",
+    "format": ".csv",
+    "rows": 200,
+    "columns": 5
+  },
+  {
+    "filename": "marketing_campaign.csv",
+    "format": ".csv",
+    "rows": 2240,
+    "columns": 29
+  },
+  {
+    "filename": "Month_Value_1.csv",
+    "format": ".csv",
+    "rows": 96,
+    "columns": 5
+  },
+  {
+    "filename": "olist_closed_deals_dataset.csv",
+    "format": ".csv",
+    "rows": 842,
+    "columns": 14
+  },
+  {
+    "filename": "olist_customers_dataset.csv",
+    "format": ".csv",
+    "rows": 99441,
+    "columns": 5
+  },
+  {
+    "filename": "online_shoppers_intention.csv",
+    "format": ".csv",
+    "rows": 12330,
+    "columns": 18
+  },
+  {
+    "filename": "retail_sales.csv",
+    "format": ".csv",
+    "rows": 4565000,
+    "columns": 8
+  },
+  {
+    "filename": "sample_items.csv",
+    "format": ".csv",
+    "rows": 301,
+    "columns": 4
+  },
+  {
+    "filename": "SampleSuperstore.csv",
+    "format": ".csv",
+    "rows": 9994,
+    "columns": 13
+  },
+  {
+    "filename": "telecom_churn.csv",
+    "format": ".csv",
+    "rows": 3333,
+    "columns": 11
+  }
+]

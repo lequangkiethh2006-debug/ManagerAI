@@ -1,0 +1,17 @@
+filename,missing_cells,missing_percent,duplicate_rows,numeric_columns,categorical_columns
+Customer Churn.csv,0,0.0,300,16,0
+customer_churn_dataset-testing-master.csv,0,0.0,0,9,3
+customer_personality_clean.csv,0,0.0,0,26,2
+grocery_chain_data.csv,25,0.1148,0,7,4
+item_categories_en.csv,0,0.0,0,1,1
+M5 sampled test.csv,0,0.0,0,1,7
+Mall_Customers.csv,0,0.0,0,4,1
+marketing_campaign.csv,24,0.0369,0,26,3
+Month_Value_1.csv,128,26.6667,0,4,1
+olist_closed_deals_dataset.csv,3300,27.9946,0,2,12
+olist_customers_dataset.csv,0,0.0,0,1,4
+online_shoppers_intention.csv,0,0.0,125,14,2
+retail_sales.csv,0,0.0,0,5,3
+sample_items.csv,0,0.0,0,1,3
+SampleSuperstore.csv,0,0.0,17,5,8
+telecom_churn.csv,0,0.0,0,11,0

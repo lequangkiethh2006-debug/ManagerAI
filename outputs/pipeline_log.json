@@ -1,0 +1,53 @@
+{
+  "stages": [
+    {
+      "stage": "RAW DATA",
+      "details": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\data\\SampleSuperstore.csv"
+    },
+    {
+      "stage": "DATA INGESTION",
+      "details": "Read 9994 rows"
+    },
+    {
+      "stage": "DATA VALIDATION",
+      "details": {
+        "rows": 9994,
+        "columns": 13,
+        "missing_cells": 0,
+        "duplicate_rows": 17,
+        "memory_mb": 1.728
+      }
+    },
+    {
+      "stage": "MISSING VALUE ANALYSIS",
+      "details": 0
+    },
+    {
+      "stage": "DUPLICATE DETECTION",
+      "details": 17
+    },
+    {
+      "stage": "DATA CLEANING",
+      "details": {
+        "before": {
+          "rows": 9994,
+          "columns": 13,
+          "missing_cells": 0,
+          "duplicate_rows": 17,
+          "memory_mb": 1.728
+        },
+        "after": {
+          "rows": 9977,
+          "columns": 13,
+          "missing_cells": 0,
+          "duplicate_rows": 0,
+          "memory_mb": 1.801
+        }
+      }
+    },
+    {
+      "stage": "PROCESSED DATA EXPORT",
+      "details": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\outputs\\processed\\SampleSuperstore_processed.csv"
+    }
+  ]
+}

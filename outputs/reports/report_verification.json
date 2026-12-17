@@ -1,0 +1,14 @@
+{
+  "pdf": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\outputs\\reports\\ManagerAI_Final_Report.pdf",
+  "bytes": 272217,
+  "megabytes": 0.26,
+  "pages": 16,
+  "selectable_text_chars": 36243,
+  "under_5_mb": true,
+  "pytest": "............                                                             [100%]\n12 passed in 9.92s",
+  "gemini_validation": {
+    "status": "online",
+    "model": "gemini-3.5-flash-lite",
+    "detail": "OK"
+  }
+}

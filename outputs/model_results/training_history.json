@@ -1,0 +1,105 @@
+{
+  "sales_regression": {
+    "MAE": 1756575.1356773276,
+    "RMSE": 2213337.9002813646,
+    "R2": 0.9279923807500847,
+    "train_rows": 51,
+    "test_rows": 13
+  },
+  "telecom_churn": {
+    "accuracy": 0.8575712143928036,
+    "precision": 0.5263157894736842,
+    "recall": 0.20618556701030927,
+    "f1": 0.2962962962962963,
+    "train_rows": 2666,
+    "test_rows": 667
+  },
+  "shopper_intention": {
+    "accuracy": 0.9014598540145985,
+    "precision": 0.7473309608540926,
+    "recall": 0.5497382198952879,
+    "f1": 0.6334841628959276,
+    "train_rows": 9864,
+    "test_rows": 2466
+  },
+  "customer_segmentation": {
+    "best_k": 6,
+    "silhouette_scores": {
+      "2": 0.33547192894004574,
+      "3": 0.357793388710272,
+      "4": 0.4039582785148566,
+      "5": 0.41664341513732767,
+      "6": 0.4284167762892593
+    },
+    "rows": 200
+  },
+  "pipeline": {
+    "before": {
+      "rows": 9994,
+      "columns": 13,
+      "missing_cells": 0,
+      "duplicate_rows": 17,
+      "memory_mb": 1.728
+    },
+    "after": {
+      "rows": 9977,
+      "columns": 13,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "memory_mb": 1.801
+    },
+    "stages": [
+      {
+        "stage": "RAW DATA",
+        "details": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\data\\SampleSuperstore.csv"
+      },
+      {
+        "stage": "DATA INGESTION",
+        "details": "Read 9994 rows"
+      },
+      {
+        "stage": "DATA VALIDATION",
+        "details": {
+          "rows": 9994,
+          "columns": 13,
+          "missing_cells": 0,
+          "duplicate_rows": 17,
+          "memory_mb": 1.728
+        }
+      },
+      {
+        "stage": "MISSING VALUE ANALYSIS",
+        "details": 0
+      },
+      {
+        "stage": "DUPLICATE DETECTION",
+        "details": 17
+      },
+      {
+        "stage": "DATA CLEANING",
+        "details": {
+          "before": {
+            "rows": 9994,
+            "columns": 13,
+            "missing_cells": 0,
+            "duplicate_rows": 17,
+            "memory_mb": 1.728
+          },
+          "after": {
+            "rows": 9977,
+            "columns": 13,
+            "missing_cells": 0,
+            "duplicate_rows": 0,
+            "memory_mb": 1.801
+          }
+        }
+      },
+      {
+        "stage": "PROCESSED DATA EXPORT",
+        "details": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\outputs\\processed\\SampleSuperstore_processed.csv"
+      }
+    ],
+    "output": "C:\\Users\\ADMIN\\OneDrive\\New folder\\ManagerAI\\outputs\\processed\\SampleSuperstore_processed.csv"
+  },
+  "datasets_audited": 16
+}
